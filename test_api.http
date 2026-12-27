@@ -1,0 +1,14 @@
+POST http://127.0.0.1:8000/api/accounts/login/
+Content-Type: application/json
+
+{
+    "username": "customer1",
+    "password": "Test@123456"
+}
+POST http://127.0.0.1:8000/api/orders/
+Content-Type: application/json
+Authorization: Bearer YOUR_ACTUAL_ACCESS_TOKEN
+
+{
+    "total_amount": "450.00"
+}
